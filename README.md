@@ -14,6 +14,6 @@ A curated collection of browser-based AI agent workflows and free online SEO, PD
 
 - **MagicAI SEO Official Website:** [https://magicaiseo.com](https://magicaiseo.com)
 - **PDF SEO Tools Official Website:** [https://pdfseotools.com](https://pdfseotools.com)
-- **MagicAI SEO on SourceForge:** [https://sourceforge.net](https://sourceforge.net)
-- **PDF SEO Tools on SourceForge:** [https://sourceforge.net](https://sourceforge.net)
+- **MagicAI SEO on SourceForge:** [https://sourceforge.net/projects/magica/](https://sourceforge.net/projects/magica/)
+- **PDF SEO Tools on SourceForge:** [https://sourceforge.net/projects/pdf-seo-tools/](https://sourceforge.net/projects/pdf-seo-tools/)
 - **GitHub Profile:** [https://github.com](https://github.com)
